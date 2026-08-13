@@ -1,0 +1,38 @@
+#
+#DAStudio Preference File
+#
+
+
+[DAStudio DDG]
+DDGFontSize=10
+
+[GLUEEditorPreferences]
+FirstTimeScrollNotification=0
+FirstTimeSimulinkPortMoveTool=1
+SuggestQuickInsertNotification=0
+
+[General]
+MatlabRelease=2026a
+
+[LibraryBrowser2]
+LBRecentName0=simulink/Commonly Used Blocks/Mux
+LBRecentName1=simulink/Commonly Used Blocks/Scope
+LBRecentName10=simulink/Math Operations/Add
+LBRecentName2=simulink/Continuous/Transfer Fcn
+LBRecentName3=simulink/Continuous/PID Controller
+LBRecentName4=simulink/Math Operations/Subtract
+LBRecentName5=simulink/Commonly Used Blocks/Subsystem
+LBRecentName6=simulink/Sources/Step
+LBRecentName7=mcblib/Controls/Controllers/PI Controller
+LBRecentName8=simulink/Commonly Used Blocks/In1
+LBRecentName9=simulink/Continuous/Transport Delay
+LBScaleFactor=1
+LBSearchHistory=Gain,summer,mux,scope,Transfer Fcn,transfer fnc,tranfer fnc,step,PI controller,PID controller,sum,inport,
+LBSearch_MatchCase=0
+LBSearch_MatchWholeWord=0
+LBSearch_UseRegExp=0
+LBSortStyle=0
+LBTreePopupHeight=500
+LBTreePopupWidth=250
+LBUseCache=1
+
